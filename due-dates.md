@@ -2,7 +2,7 @@
 
 > This is a public copy of my due-date calendar. If you see any errors, please let me know [→](https://discord.com/users/756577904086745099). Dates are cross-checked against course outlines and Brightspace where possible, but Brightspace and official college communications are always authoritative. Not affiliated with or endorsed by Algonquin College.
 
-Last updated: Dec 2, 2026
+Last updated: Dec 3, 2026
 
 Class times (for assessments): CST3104 Mon 09:00–13:00 · ESC4300 Mon 14:00–17:00 · CST3105 Tue 13:00–16:00 · CST3107 Tue 16:30–18:30 · CST3106 Wed 16:00–20:00 · MGT4701 Thu 19:00–22:00
 
@@ -85,7 +85,7 @@ Legend
 | Mon Dec 7 | CST3104 | Final Project demonstration (in-lab) | 25% | Week 14; late demos not accepted |
 | Mon Dec 7, 11:59 PM | ESC4300 | Group Project Report (65 pts) + Presentation (35 pts) | 20% total (≈13% + ≈7%) | |
 | Mon Dec 7, 11:59 PM | CST3107 | Assignment 2 – Linux install/config report | 10% | Opens Nov 8 |
-| Sat Dec 8 | CST3105 | Assignment 2 Presentation | 15% | |
+| Tue Dec 8 | CST3105 | Assignment 2 Presentation | 15% | |
 | Thu Dec 10 | MGT4701 | Group Project Presentation | incl. in 20% project | Week 14 |
 | Sun Dec 13, 11:59 PM | CST3106 | Assignment 3 – Hospital Triage App | 18% | |
 | Sun Dec 13, 5:00 PM | CST3106 | PD#3 – Portfolio + Triage App | 6% | |
